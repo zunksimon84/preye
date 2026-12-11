@@ -70,13 +70,14 @@
       treff_time: "07:30",
     }, SCHWARZENHOF_NACH),
     // Peenwerder — aus der Jagdplanung, Treffzeit Samstag laut Jakob 08:00.
-    // Für die Forsthalle sind keine Koordinaten hinterlegt, daher ohne
-    // Routen-Link.
+    // Koordinaten der Forsthalle von Jakob (Google-Maps-Link).
     {
       jagd: "Drückjagd Peenwerder Nord (mit allen Nachbarn)",
       revier: "Peenwerder · Nord, Nordrand",
       datum: "2026-12-12",
       treffpunkt: "Forsthalle Rützenfelde",
+      treffpunkt_lat: 53.625749,
+      treffpunkt_lng: 12.856962,
       treff_time: "08:00",
     },
     {
@@ -84,6 +85,8 @@
       revier: "Peenwerder · Hauptrevier",
       datum: "2026-12-13",
       treffpunkt: "Forsthalle Rützenfelde",
+      treffpunkt_lat: 53.625749,
+      treffpunkt_lng: 12.856962,
       treff_time: "07:30",
     },
     Object.assign({
